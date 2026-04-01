@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "ReadIt",
+    "slug": "readit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-asset",
+      "expo-secure-store"
+    ]
+  }
+}
